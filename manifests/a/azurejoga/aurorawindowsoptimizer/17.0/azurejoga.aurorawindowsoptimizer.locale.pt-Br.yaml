@@ -2,11 +2,17 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
 
 PackageIdentifier: azurejoga.aurorawindowsoptimizer
-PackageVersion: "17.0"
+PackageVersion: 17.0
 PackageLocale: pt-Br
+PackageUrl: https://github.com/azurejoga/Aurora-Windows-Optimizer
 Publisher: azurejoga
-PackageName: aurora windows optimizer
-License: mit licence
-ShortDescription: aurora is a powerfull optimizator
+PackageName: Aurora Windows Optimizer
+License: MIT
+ShortDescription: The ultimate Windows optimizer, an incredibly powerful tool that enhances your PC's performance.
+Tags:
+- optimizing
+- antibloatware
+- otimizar
+- otimizador
 ManifestType: defaultLocale
 ManifestVersion: 1.6.0
